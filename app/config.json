@@ -1,11 +1,20 @@
 {
   "resources": {
     "models": {
+      "earth" : {
+        "path" : "earth/earth.obj"
+      },
+      "sun" : {
+        "path" : "sun/13913_Sun_v2_l3.obj"
+      },
+      "moon" : {
+        "path" : "moon/Moon2K.obj"
+      }
     }
   },
   "window": {
-    "height": 600,
-    "title": "Hello, window!",
-    "width": 800
+    "height": 1200,
+    "title": "Celestial dance",
+    "width": 1800
   }
 }
